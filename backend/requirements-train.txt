@@ -1,0 +1,4 @@
+# Extra dependencies to retrain locally:  pip install -r requirements-train.txt
+-r requirements.txt
+pandas
+uvicorn[standard]

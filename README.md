@@ -61,3 +61,14 @@ Successful `/api/predict` response:
 ## Notes on the figures
 
 The dashboard shows the figures **reported in the notebook** (`reported` in `experiment.json`). A local retrain reproduces the selected Naive Bayes model exactly. Logistic Regression differs by one test message (25 missed spam locally versus 24 in the notebook) because of numerical differences between environments. The site states this and stores both sets of figures.
+
+## Deploying to Vercel
+
+`vercel.json` at the repo root deploys both folders as **one Vercel project** using services:
+
+* `frontend` (Next.js) is public at `/`.
+* `backend` (FastAPI) is public at `/api/*`. Vercel passes the full path, so `/api/predict` reaches the `@app.post("/api/predict")` route unchanged.
+
+The browser calls `/api/*` on the same domain, so no `BACKEND_URL`, CORS or binding is needed in production. On Vercel the Next.js `/api` proxy is switched off (`process.env.VERCEL`); it is only used for local `npm run dev`.
+
+The backend installs only `requirements.txt` (scikit-learn, numpy, joblib, fastapi) on Python 3.12. The trained `backend/model/*.joblib` files must be committed. To test all services together locally, run `vercel dev` from the repo root.

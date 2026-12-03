@@ -1,6 +1,6 @@
+# Runtime dependencies for the FastAPI service (what Vercel installs).
+# scikit-learn is pinned to the version that produced model/*.joblib.
 scikit-learn==1.8.0
-pandas
 numpy
 joblib
 fastapi
-uvicorn[standard]
