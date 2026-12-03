@@ -1,0 +1,474 @@
+{
+  "generated_at": "2026-12-03T14:34:05+00:00",
+  "sklearn_version": "1.8.0",
+  "selected_model": "Multinomial Naive Bayes",
+  "dataset": {
+    "raw_total": 5572,
+    "raw_ham": 4825,
+    "raw_spam": 747,
+    "raw_ham_pct": 86.59,
+    "raw_spam_pct": 13.41,
+    "exact_duplicates": 403,
+    "after_exact_dedup": 5169,
+    "clean_total": 5126,
+    "clean_ham": 4497,
+    "clean_spam": 629,
+    "removed_total": 446,
+    "train_total": 4100,
+    "test_total": 1026,
+    "train_ham": 3597,
+    "train_spam": 503,
+    "test_ham": 900,
+    "test_spam": 126,
+    "length": {
+      "ham": {
+        "median_chars": 52.0,
+        "median_words": 11.0,
+        "mean_chars": 71.0,
+        "q1_chars": 33.0,
+        "q3_chars": 92.0
+      },
+      "spam": {
+        "median_chars": 149.0,
+        "median_words": 25.0,
+        "mean_chars": 138.9,
+        "q1_chars": 132.5,
+        "q3_chars": 157.0
+      }
+    },
+    "length_histogram": [
+      {
+        "bin": "0\u201319",
+        "lo": 0,
+        "ham": 3.19,
+        "spam": 0.27
+      },
+      {
+        "bin": "20\u201339",
+        "lo": 20,
+        "ham": 31.67,
+        "spam": 0.8
+      },
+      {
+        "bin": "40\u201359",
+        "lo": 40,
+        "ham": 21.41,
+        "spam": 2.28
+      },
+      {
+        "bin": "60\u201379",
+        "lo": 60,
+        "ham": 12.75,
+        "spam": 3.08
+      },
+      {
+        "bin": "80\u201399",
+        "lo": 80,
+        "ham": 8.6,
+        "spam": 3.35
+      },
+      {
+        "bin": "100\u2013119",
+        "lo": 100,
+        "ham": 5.53,
+        "spam": 7.23
+      },
+      {
+        "bin": "120\u2013139",
+        "lo": 120,
+        "ham": 5.26,
+        "spam": 16.87
+      },
+      {
+        "bin": "140\u2013159",
+        "lo": 140,
+        "ham": 6.55,
+        "spam": 51.14
+      },
+      {
+        "bin": "160\u2013179",
+        "lo": 160,
+        "ham": 2.03,
+        "spam": 14.32
+      },
+      {
+        "bin": "180\u2013199",
+        "lo": 180,
+        "ham": 0.66,
+        "spam": 0.54
+      },
+      {
+        "bin": "200\u2013219",
+        "lo": 200,
+        "ham": 0.39,
+        "spam": 0.0
+      },
+      {
+        "bin": "220\u2013239",
+        "lo": 220,
+        "ham": 0.35,
+        "spam": 0.13
+      },
+      {
+        "bin": "240+",
+        "lo": 240,
+        "ham": 1.6,
+        "spam": 0.0
+      }
+    ]
+  },
+  "features": {
+    "vectorizer": "TF-IDF",
+    "max_features": 3000,
+    "stop_words": "english",
+    "vocabulary_size": 3000,
+    "idf": "smoothed",
+    "norm": "l2"
+  },
+  "reported": {
+    "source": "ML_SMS_Project_Report.ipynb saved outputs (Sections 6.2 and 7.1)",
+    "cv_tuning": [
+      {
+        "model": "Logistic Regression",
+        "param": "C",
+        "value": 1,
+        "mean_f1": 80.82,
+        "best": false
+      },
+      {
+        "model": "Logistic Regression",
+        "param": "C",
+        "value": 3,
+        "mean_f1": 88.57,
+        "best": false
+      },
+      {
+        "model": "Logistic Regression",
+        "param": "C",
+        "value": 10,
+        "mean_f1": 91.13,
+        "best": true
+      },
+      {
+        "model": "Multinomial Naive Bayes",
+        "param": "alpha",
+        "value": 0.1,
+        "mean_f1": 92.02,
+        "best": true
+      },
+      {
+        "model": "Multinomial Naive Bayes",
+        "param": "alpha",
+        "value": 0.5,
+        "mean_f1": 90.65,
+        "best": false
+      },
+      {
+        "model": "Multinomial Naive Bayes",
+        "param": "alpha",
+        "value": 1,
+        "mean_f1": 87.01,
+        "best": false
+      }
+    ],
+    "test_results": [
+      {
+        "model": "Always ham",
+        "accuracy": 87.72,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tn": 900,
+        "fp": 0,
+        "fn": 126,
+        "tp": 0,
+        "selected": false
+      },
+      {
+        "model": "Logistic Regression",
+        "accuracy": 96.98,
+        "precision": 93.58,
+        "recall": 80.95,
+        "f1": 86.81,
+        "tn": 893,
+        "fp": 7,
+        "fn": 24,
+        "tp": 102,
+        "selected": false
+      },
+      {
+        "model": "Multinomial Naive Bayes",
+        "accuracy": 97.95,
+        "precision": 96.46,
+        "recall": 86.51,
+        "f1": 91.21,
+        "tn": 896,
+        "fp": 4,
+        "fn": 17,
+        "tp": 109,
+        "selected": true
+      }
+    ]
+  },
+  "reproduced_differs_for": [
+    "Logistic Regression"
+  ],
+  "cv": {
+    "folds": 5,
+    "scoring": "spam F1",
+    "tuning": [
+      {
+        "model": "Logistic Regression",
+        "param": "C",
+        "value": 1,
+        "mean_f1": 80.53,
+        "std_f1": 1.9,
+        "best": false
+      },
+      {
+        "model": "Logistic Regression",
+        "param": "C",
+        "value": 3,
+        "mean_f1": 88.57,
+        "std_f1": 1.8,
+        "best": false
+      },
+      {
+        "model": "Logistic Regression",
+        "param": "C",
+        "value": 10,
+        "mean_f1": 90.92,
+        "std_f1": 1.8,
+        "best": true
+      },
+      {
+        "model": "Multinomial Naive Bayes",
+        "param": "alpha",
+        "value": 0.1,
+        "mean_f1": 92.23,
+        "std_f1": 1.8,
+        "best": true
+      },
+      {
+        "model": "Multinomial Naive Bayes",
+        "param": "alpha",
+        "value": 0.5,
+        "mean_f1": 90.89,
+        "std_f1": 0.79,
+        "best": false
+      },
+      {
+        "model": "Multinomial Naive Bayes",
+        "param": "alpha",
+        "value": 1,
+        "mean_f1": 86.88,
+        "std_f1": 1.08,
+        "best": false
+      }
+    ],
+    "best": {
+      "Logistic Regression": {
+        "params": {
+          "C": 10
+        },
+        "mean_f1": 90.92
+      },
+      "Multinomial Naive Bayes": {
+        "params": {
+          "alpha": 0.1
+        },
+        "mean_f1": 92.23
+      }
+    }
+  },
+  "test_results": [
+    {
+      "model": "Always ham",
+      "accuracy": 87.72,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 900,
+      "fp": 0,
+      "fn": 126,
+      "tp": 0,
+      "selected": false
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 96.88,
+      "precision": 93.52,
+      "recall": 80.16,
+      "f1": 86.32,
+      "tn": 893,
+      "fp": 7,
+      "fn": 25,
+      "tp": 101,
+      "selected": false
+    },
+    {
+      "model": "Multinomial Naive Bayes",
+      "accuracy": 97.95,
+      "precision": 96.46,
+      "recall": 86.51,
+      "f1": 91.21,
+      "tn": 896,
+      "fp": 4,
+      "fn": 17,
+      "tp": 109,
+      "selected": true
+    }
+  ],
+  "top_terms": {
+    "spam": [
+      {
+        "term": "claim",
+        "llr": 6.455
+      },
+      {
+        "term": "prize",
+        "llr": 6.387
+      },
+      {
+        "term": "www",
+        "llr": 6.202
+      },
+      {
+        "term": "150p",
+        "llr": 5.962
+      },
+      {
+        "term": "guaranteed",
+        "llr": 5.768
+      },
+      {
+        "term": "18",
+        "llr": 5.726
+      },
+      {
+        "term": "16",
+        "llr": 5.66
+      },
+      {
+        "term": "1000",
+        "llr": 5.655
+      },
+      {
+        "term": "ringtone",
+        "llr": 5.643
+      },
+      {
+        "term": "cs",
+        "llr": 5.611
+      },
+      {
+        "term": "tone",
+        "llr": 5.593
+      },
+      {
+        "term": "500",
+        "llr": 5.578
+      }
+    ],
+    "ham": [
+      {
+        "term": "gt",
+        "llr": -4.82
+      },
+      {
+        "term": "lt",
+        "llr": -4.809
+      },
+      {
+        "term": "lor",
+        "llr": -4.648
+      },
+      {
+        "term": "da",
+        "llr": -4.582
+      },
+      {
+        "term": "later",
+        "llr": -4.223
+      },
+      {
+        "term": "doing",
+        "llr": -4.116
+      },
+      {
+        "term": "work",
+        "llr": -4.05
+      },
+      {
+        "term": "lol",
+        "llr": -4.048
+      },
+      {
+        "term": "ask",
+        "llr": -4.01
+      },
+      {
+        "term": "happy",
+        "llr": -3.965
+      },
+      {
+        "term": "say",
+        "llr": -3.94
+      },
+      {
+        "term": "really",
+        "llr": -3.902
+      }
+    ]
+  },
+  "errors": {
+    "false_alerts": [
+      "When you get free, call me",
+      "K k:) sms chat with me.",
+      "If you were/are free i can give. Otherwise nalla adi entey nattil kittum",
+      "Have you laid your airtel line to rest?"
+    ],
+    "missed_spam": [
+      "Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs)",
+      "CALL 09\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022 & LISTEN TO EXTREME DIRTY LIVE CHAT GOING ON IN THE OFFICE RIGHT NOW TOTAL PRIVACY NO ONE KNOWS YOUR [sic] LISTENING 60P MIN 24/7MP 08\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022+",
+      "RCT' THNQ Adrian for U text. Rgds Vatian",
+      "Hi, the SEXYCHAT girls are waiting for you to text them. Text now for a great night chatting. send STOP to stop this service",
+      "Dear Voucher Holder 2 claim your 1st class airport lounge passes when using Your holiday voucher call 08\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022. When booking quote 1st class x 2",
+      "ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O \u00e5\u00a3250 3 WANT \u00e5\u00a3800"
+    ]
+  },
+  "samples": [
+    {
+      "label": "ham",
+      "text": "What r u cooking me for dinner?"
+    },
+    {
+      "label": "ham",
+      "text": "So dont use hook up any how"
+    },
+    {
+      "label": "ham",
+      "text": "Dont you have message offer"
+    },
+    {
+      "label": "ham",
+      "text": "Yesterday its with me only . Now am going home."
+    },
+    {
+      "label": "spam",
+      "text": "Bought one ringtone and now getting texts costing 3 pound offering more tones etc"
+    },
+    {
+      "label": "spam",
+      "text": "RGENT! This is the 2nd attempt to contact U!U have WON \u00e5\u00a31250 CALL 09\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022 b4 05\u2022\u2022\u2022\u2022 T&CsBCM4235WC1N3XX. callcost 150ppm mobilesvary. max\u00e5\u00a37. 50"
+    },
+    {
+      "label": "spam",
+      "text": "goldviking (29/M) is inviting you to be his friend. Reply YES-762 or NO-762 See him: www.SMS.ac/u/goldviking STOP? Send STOP FRND to 62\u2022\u2022\u2022"
+    },
+    {
+      "label": "spam",
+      "text": "Welcome to Select, an O2 service with added benefits. You can now call our specially trained advisors FREE from your mobile by dialling 402."
+    }
+  ]
+}
