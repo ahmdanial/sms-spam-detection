@@ -22,7 +22,7 @@ export function Logo() {
         <path d="M6 9.5h9M6 13h14M6 16.5h6" stroke="#f4f4f1" strokeWidth="1.6" strokeLinecap="round" />
         <circle cx="19" cy="17" r="2.6" fill="#a6f36a" />
       </svg>
-      <span className="text-[15px] font-semibold tracking-tight">Signalcheck</span>
+      <span className="text-[15px] font-semibold tracking-tight">OffSpam</span>
     </span>
   );
 }
@@ -66,7 +66,7 @@ export function Nav() {
           scrolled || open ? "border-line bg-bg/80 backdrop-blur-xl" : "border-transparent"
         }`}
       >
-        <Link href="/" aria-label="Signalcheck home" className="rounded-md">
+        <Link href="/" aria-label="OffSpam home" className="rounded-md">
           <Logo />
         </Link>
         <ul className="hidden items-center gap-1 lg:flex">

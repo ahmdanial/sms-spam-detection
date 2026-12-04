@@ -7,9 +7,9 @@ import { Providers } from "@/components/Providers";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "Signalcheck — SMS Spam Detection", template: "%s · Signalcheck" },
+  title: { default: "OffSpam — Spam off. Ham on.", template: "%s · OffSpam" },
   description:
-    "An intelligent SMS classification system powered by machine learning. TF-IDF + Multinomial Naive Bayes trained on the SMS Spam Collection.",
+    "OffSpam: spam off, ham on. An intelligent SMS classification system powered by machine learning. TF-IDF + Multinomial Naive Bayes trained on the SMS Spam Collection.",
 };
 
 export const viewport: Viewport = { themeColor: "#101318" };

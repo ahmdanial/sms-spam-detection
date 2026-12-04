@@ -83,7 +83,7 @@ export function Hero() {
           className="eyebrow mb-8 flex flex-wrap items-center gap-3"
         >
           <span className="rounded-full border border-line-2 px-2.5 py-1 text-fg">SMS Spam Detection</span>
-          <span>Intelligent message classification system</span>
+          <span>Spam off. <span className="text-ham">Ham on.</span></span>
         </motion.div>
 
         <h1 className="display text-[clamp(3rem,9vw,9rem)]">

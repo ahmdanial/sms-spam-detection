@@ -1,4 +1,6 @@
-# Signalcheck: SMS Spam Detection
+# OffSpam: SMS Spam Detection
+
+*Spam off. Ham on.*
 
 An interactive web app for the CSNB5213 SMS spam classification project. It has a live detection studio that uses the **real trained scikit-learn pipeline**, a model performance dashboard, a dataset explorer, an interactive walkthrough of the ML workflow, and the project methodology.
 

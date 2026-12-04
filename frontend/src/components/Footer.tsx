@@ -8,6 +8,9 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
             <Logo />
+            <p className="display mt-8 text-[clamp(2rem,4vw,3rem)]">
+              Spam off. <span className="text-ham">Ham on.</span>
+            </p>
             <p className="mt-5 max-w-sm text-[14px] leading-relaxed text-fg-2">
               SMS Spam Detection: an intelligent message classification system. Built for CSNB5213 Machine
               Learning and Data Analytics, Group 1 · Section 02B, Semester 1 2026/2027.
